@@ -1,0 +1,52 @@
+{
+  "id": "550e8400-e29b-41d4-a716-446655440000",
+  "name": "La Comarca → Mordor",
+  "theme": "lotr",
+  "totalDistance": 1779,
+  "description": "El épico viaje desde la Comarca hasta el Monte del Destino",
+  "imageAsset": "mordor_journey",
+  "checkpoints": [
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440001",
+      "name": "La Comarca",
+      "distanceFromStart": 0,
+      "description": "Tu aventura comienza en Bolsón Cerrado",
+      "funFact": "Frodo comenzó su viaje el 23 de septiembre"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440002",
+      "name": "Bree",
+      "distanceFromStart": 177,
+      "description": "La primera parada importante",
+      "funFact": "Aquí conocieron a Trancos"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440003",
+      "name": "Rivendel",
+      "distanceFromStart": 445,
+      "description": "El refugio de los elfos",
+      "funFact": "Aquí se formó la Comunidad del Anillo"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440004",
+      "name": "Moria",
+      "distanceFromStart": 712,
+      "description": "Las antiguas minas de los enanos",
+      "funFact": "¡Cuidado con el Balrog!"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440005",
+      "name": "Lothlórien",
+      "distanceFromStart": 890,
+      "description": "El bosque dorado de Galadriel",
+      "funFact": "Recibieron los regalos élficos aquí"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440006",
+      "name": "Monte del Destino",
+      "distanceFromStart": 1779,
+      "description": "¡El final de tu épica aventura!",
+      "funFact": "¡Lo lograste! ¡El Anillo ha sido destruido!"
+    }
+  ]
+}
